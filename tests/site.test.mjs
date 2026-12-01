@@ -15,9 +15,9 @@ test('practice data contains verified core contact details', async () => {
   assert.equal(data.contact.address.state, 'CA');
   assert.equal(data.contact.address.zip, '95350');
   assert.match(data.appointments.url, /^https:\/\//);
-  assert.equal(data.reviews.captureDate, '2026-07-13');
+  assert.equal(data.reviews.captureDate, '2026-11-25');
   assert.equal(data.reviews.average, 4.98);
-  assert.equal(data.reviews.count, 448);
+  assert.equal(data.reviews.count, 463);
 });
 
 test('source assets exist and provenance records their usage status', async () => {

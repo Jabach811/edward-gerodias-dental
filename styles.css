@@ -55,6 +55,11 @@ h3 { font-size: var(--t-h3); font-weight: 700; letter-spacing: -.015em; line-hei
 .hero { position: relative; background: var(--ink) url("assets/optimized/storefront.webp") center 30% / cover no-repeat; min-height: 100dvh; display: flex; flex-direction: column; overflow: clip; }
 .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12,22,46,.96) 0%, rgba(12,22,46,.88) 52%, rgba(12,22,46,.5) 100%); }
 .hero > * { position: relative; width: 100%; }
+.langbar { display: flex; justify-content: flex-end; gap: 20px; padding-top: 14px; font-size: 13px; }
+.langbar a { text-decoration: none; opacity: .75; }
+.langbar a:hover { opacity: 1; text-decoration: underline; }
+.langbar [aria-current] { font-weight: 600; }
+.langbar + .nav { padding-top: 8px; }
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 22px; padding-bottom: 22px; }
 .mark { font-weight: 700; font-size: 18px; text-decoration: none; letter-spacing: -.01em; }
 .nav nav { display: flex; gap: 28px; font-size: var(--t-label); }
@@ -108,6 +113,16 @@ h3 { font-size: var(--t-h3); font-weight: 700; letter-spacing: -.015em; line-hei
 .facts strong { display: block; font-size: 44px; font-weight: 800; letter-spacing: -.04em; line-height: 1; font-variant-numeric: tabular-nums; }
 .facts span { display: block; margin-top: 10px; font-size: var(--t-body); line-height: 1.45; color: var(--mute); }
 
+/* patient reviews */
+.voices ul { margin-top: 56px; }
+.voices li { display: grid; grid-template-columns: 220px 1fr; gap: 32px; padding: 28px 0; border-top: 1px solid var(--line); }
+.voices h3 { padding-top: 3px; }
+.voices q { display: block; font-size: var(--t-lead); line-height: 1.5; max-width: 60ch; text-wrap: pretty; }
+.voices .who { margin-top: 10px; font-size: var(--t-label); font-weight: 600; }
+.voices .who span { font-weight: 400; color: var(--mute); }
+.voices .src { margin-top: 40px; font-size: var(--t-label); color: var(--mute); }
+.voices .src a { font-weight: 600; }
+
 /* visit */
 .visit { background: var(--ink); padding-bottom: 0; }
 .visit .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
@@ -134,6 +149,8 @@ h3 { font-size: var(--t-h3); font-weight: 700; letter-spacing: -.015em; line-hei
   .rows li { grid-template-columns: 96px 1fr; }
   .foot { margin-top: 64px; }
   .care ul { grid-template-columns: 1fr; margin-top: 44px; }
+  .voices ul { margin-top: 40px; }
+  .voices li { grid-template-columns: 1fr; gap: 8px; padding: 24px 0; }
   .facts { grid-template-columns: 1fr 1fr; gap: 28px 20px; margin-top: 48px; }
   .facts strong { font-size: 36px; }
 }
